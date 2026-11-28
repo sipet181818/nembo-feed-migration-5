@@ -1,14 +1,13 @@
 import type { RefObject } from 'react';
-import logo from '@/assets/ggs-story-promo-logo.png.asset.json';
-import french from '@/assets/ggs-festive-candy-cane.webp.asset.json';
-import cherryRed from '@/assets/ggs-festive-snowflake-red.webp.asset.json';
-import catEye from '@/assets/ggs-festive-gold-cat-eye.webp.asset.json';
-import pearl from '@/assets/ggs-festive-snow-pearl.webp.asset.json';
-import cherry from '@/assets/ggs-festive-gift-ribbon.webp.asset.json';
-import marble from '@/assets/ggs-festive-gold-confetti.webp.asset.json';
-import forest from '@/assets/ggs-festive-christmas-tree.webp.asset.json';
-import daisy from '@/assets/ggs-festive-fireworks.webp.asset.json';
-import glitter from '@/assets/ggs-festive-silver-tips.webp.asset.json';
+import french from '@/assets/ggs-festive-candy-cane-restored.webp.asset.json';
+import cherryRed from '@/assets/ggs-festive-snowflake-red-restored.webp.asset.json';
+import catEye from '@/assets/ggs-festive-gold-cat-eye-restored.webp.asset.json';
+import pearl from '@/assets/ggs-festive-snow-pearl-restored.webp.asset.json';
+import cherry from '@/assets/ggs-festive-gift-ribbon-restored.webp.asset.json';
+import marble from '@/assets/ggs-festive-gold-confetti-restored.webp.asset.json';
+import forest from '@/assets/ggs-festive-christmas-tree-restored.webp.asset.json';
+import daisy from '@/assets/ggs-festive-fireworks-restored.webp.asset.json';
+import glitter from '@/assets/ggs-festive-silver-tips-restored.webp.asset.json';
 import './GgsStoryPromosSlide.css';
 import './GgsDecemberNailsSlide.css';
 
@@ -29,7 +28,10 @@ export function GgsDecemberNailsSlide({ exportRef }: { exportRef?: RefObject<HTM
   return (
     <div ref={exportRef as RefObject<HTMLDivElement | null>} className="ggdn-root ggsp-root" aria-label="GGS Feed 69 — December Nail Edit">
       <header className="ggsp-header">
-        <img className="ggsp-logo" src={logo.url} alt="GGS Beauty Salon & Spa" />
+        <div className="ggdn-brand" aria-label="GGS Beauty Salon & Spa">
+          <strong>GGS</strong>
+          <span>Beauty Salon &amp; Spa</span>
+        </div>
         <p className="ggsp-motto">Grooming is better<em>your style, your crown</em></p>
       </header>
       <div className="ggdn-heading">

@@ -1,5 +1,8 @@
 .ggdn-root{position:relative;isolation:isolate;width:100%;aspect-ratio:3/4;overflow:hidden;container-type:inline-size;background:var(--ggpn-paper);color:var(--ggpn-ink);font-family:'DM Sans',sans-serif}
 .ggdn-root *{box-sizing:border-box;letter-spacing:0}
+.ggdn-brand{position:absolute;left:4cqw;top:3.2cqw;display:flex;flex-direction:column;align-items:flex-start;color:var(--ggpn-primary);line-height:1}
+.ggdn-brand strong{font-family:'Playfair Display',Georgia,serif;font-size:7.2cqw;font-style:italic;font-weight:700}
+.ggdn-brand span{margin-top:.8cqw;font-size:1.9cqw;font-weight:700;text-transform:uppercase}
 .ggdn-heading{position:absolute;top:16.4cqw;left:5cqw;right:5cqw;text-align:center}
 .ggdn-heading h2{margin:0;font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:9.6cqw;line-height:1.08;color:var(--ggpn-ink)}
 .ggdn-heading h2 em{display:block;font-size:10.2cqw;font-weight:600;color:var(--ggpn-primary)}

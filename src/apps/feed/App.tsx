@@ -4,9 +4,7 @@ import ggsPromoPijatPng from '@/assets/ggs-feed-65-promo-pijat.png';
 import ggsPromoNailArtPng from '@/assets/ggs-feed-66-promo-nail-art.png';
 import { GgsPromoNailArtSlide } from './components/GgsPromoNailArtSlide';
 import { GgsFeedPromosSlide } from './components/GgsFeedPromosSlide';
-import { GgsFestiveNailsVideo } from './components/GgsFestiveNailsVideo';
-import ggsDecemberNailsVideo from '@/assets/ggs-december-festive-nails.mp4.asset.json';
-import ggsDecemberNailsPoster from '@/assets/ggs-december-festive-nails-poster.jpg.asset.json';
+import { GgsDecemberNailsSlide } from './components/GgsDecemberNailsSlide';
 import ggsFeed67PromosPng from '@/assets/ggs-feed-67-promos.png.asset.json';
 import ggsFeed68PromosPng from '@/assets/ggs-feed-68-promos.png.asset.json';
 import slide32VideoAsset from '@/assets/nempo-feed-slide-32.mp4.asset.json';
@@ -3233,7 +3231,7 @@ function ClientFeedArtwork({
     return <GgsFeedPromosSlide part={slide === 67 ? 1 : 2} exportRef={exportRef} />;
   }
   if (!isStory && slide === 69) {
-    return <GgsFestiveNailsVideo src={ggsDecemberNailsVideo.url} poster={ggsDecemberNailsPoster.url} />;
+    return <GgsDecemberNailsSlide exportRef={exportRef} />;
   }
   if (!isStory && slide === 63) {
     return <GgsUjungRambutKakiCapture exportRef={exportRef} />;
@@ -4177,12 +4175,6 @@ function App() {
                   PNG 3240×4320. Di iPad/iPhone pilih “Simpan Gambar” atau “Simpan ke File”; jika gambar terbuka, tekan lama lalu Simpan.
                 </p>
               </>
-            ) : activeFeed === 'client' && activeClientSlide === 69 ? (
-              <PrebuiltVideoDownload
-                key="ggs-feed-69"
-                src={ggsDecemberNailsVideo.url}
-                fileName="GGS-Feed-69-December-Nail-Edit.mp4"
-              />
             ) : activeFeed === 'client' && (activeClientSlide === 67 || activeClientSlide === 68) ? (
               <PrebuiltPngDownload
                 key={`ggs-feed-${activeClientSlide}`}
