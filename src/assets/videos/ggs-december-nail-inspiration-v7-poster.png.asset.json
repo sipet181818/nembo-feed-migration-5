@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "7efda53d-e54d-4f72-9da8-9ec99e47b043",
-  "project_id": "22d5c660-f983-4ce2-8f16-91565020f2c7",
-  "url": "/__l5e/assets-v1/7efda53d-e54d-4f72-9da8-9ec99e47b043/ggs-december-nail-inspiration-v7-poster.png",
-  "r2_key": "a/v1/22d5c660-f983-4ce2-8f16-91565020f2c7/7efda53d-e54d-4f72-9da8-9ec99e47b043/ggs-december-nail-inspiration-v7-poster.png",
-  "original_filename": "ggs-december-nail-inspiration-v7-poster.png",
-  "size": 1460927,
   "content_type": "image/png",
-  "created_at": "2026-11-28T08:08:28Z"
+  "created_at": "2026-11-28T08:08:28Z",
+  "original_filename": "ggs-december-nail-inspiration-v7-poster.png",
+  "project_id": "9089d625-73f9-4da8-9760-ad1a5dc6328e",
+  "r2_key": "a/v1/9089d625-73f9-4da8-9760-ad1a5dc6328e/7efda53d-e54d-4f72-9da8-9ec99e47b043/ggs-december-nail-inspiration-v7-poster.png",
+  "size": 1460927,
+  "url": "/__l5e/assets-v1/7efda53d-e54d-4f72-9da8-9ec99e47b043/ggs-december-nail-inspiration-v7-poster.png",
+  "version": 1
 }
