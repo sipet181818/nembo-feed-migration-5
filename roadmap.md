@@ -7,3 +7,5 @@
 - [x] Slide 69: compact title, tight to the top, not eating space.
 - [x] Slide 69: 15 nail designs in the rotation.
 - [x] Preserve the current header/footer exactly; adjust only the title and reduce nail-image size, then verify playback/download.
+- [x] GGS 69: header/footer sama seperti slide 68
+- [x] GGS 69: slider foto lebih rapi profesional + nama jenis desain kuku
