@@ -6,3 +6,4 @@
 - [x] Install revised MP4 and verify matching playback/download.
 - [x] Slide 69: compact title, tight to the top, not eating space.
 - [x] Slide 69: 15 nail designs in the rotation.
+- [x] Preserve the current header/footer exactly; adjust only the title and reduce nail-image size, then verify playback/download.
