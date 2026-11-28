@@ -2,5 +2,5 @@
 - [x] Render a motion-graphics video using all four uploaded nail-art references.
 - [x] Install the project-owned video and poster in GGS Feed 69 with MP4 download.
 - [x] Verify playback, controls, and download on desktop and mobile.
-- [ ] Revise slide 69 with the existing GGS header/footer and AI manicure images that change with animation.
-- [ ] Install revised MP4 and verify matching playback/download.
+- [x] Revise slide 69 with the existing GGS header/footer and AI manicure images that change with animation.
+- [x] Install revised MP4 and verify matching playback/download.
