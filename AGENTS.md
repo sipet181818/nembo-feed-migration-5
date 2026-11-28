@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- GGS Feed 69 plays and downloads the same project-owned MP4 through `GgsFestiveNailsVideo` and `PrebuiltVideoDownload`; why: the animated preview and saved video must match without depending on migrated media.
