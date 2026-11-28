@@ -9,3 +9,4 @@
 - [x] Preserve the current header/footer exactly; adjust only the title and reduce nail-image size, then verify playback/download.
 - [x] GGS 69: header/footer sama seperti slide 68
 - [x] GGS 69: slider foto lebih rapi profesional + nama jenis desain kuku
+- [x] GGS 69: teks grooming terlihat + isi diturunkan
