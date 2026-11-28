@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - GGS Feed 69 plays and downloads the same project-owned MP4 through `GgsFestiveNailsVideo` and `PrebuiltVideoDownload`; why: the animated preview and saved video must match without depending on migrated media.
+- GGS video revisions use the earlier exported slide's cropped header/footer pixels as composition inputs when migrated overlay assets are inaccessible; why: the existing frame can be matched without redrawing its logo or contact text.
