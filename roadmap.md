@@ -22,3 +22,4 @@
 - [x] Gambar ulang wajah asli agar menyatu dengan ilustrasi (tidak ditempel).
 - [x] Peserta Family Gathering jadi foto realistis dengan wajah asli (bukan kartun).
 - [x] Wajah cewek rafting pakai wajah asli dari foto (dibaurkan, tidak terlihat ditempel).
+- [ ] Banner Family Gathering: background baru + foto asli orang utuh (bukan wajah tempel) agar wajah sama persis.
