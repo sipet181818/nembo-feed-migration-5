@@ -1,3 +1,5 @@
+import familyBannerWeb from '@/assets/family-gathering-banner-web.jpg.asset.json';
+import familyBannerFull from '@/assets/family-gathering-banner.png.asset.json';
 import gscLogoImage from '@/assets/good-story-cafe-logo.jpg';
 import { GgsPromoPijatSlide } from './components/GgsPromoPijatSlide';
 import ggsPromoPijatPng from '@/assets/ggs-feed-65-promo-pijat.png';
@@ -3261,6 +3263,7 @@ function ClientFeedArtwork({
 }
 
 function App() {
+  const [showFamilyBanner, setShowFamilyBanner] = useState(false);
   const [activeFeed, setActiveFeed] = useState<
     | 'nempo'
     | 'client'
@@ -3665,12 +3668,31 @@ function App() {
           isSpreadsheet ? 'justify-start' : 'justify-center'
         }`}
       >
-        <a
-          href="/family-gathering"
+        <button
+          type="button"
+          onClick={() => setShowFamilyBanner((v) => !v)}
           className="mb-2 rounded-full bg-[#d6247a] px-4 py-1.5 text-sm font-bold text-white shadow"
         >
-          Lihat Banner Family Gathering
-        </a>
+          {showFamilyBanner ? 'Tutup Banner Family Gathering' : 'Lihat Banner Family Gathering'}
+        </button>
+        {showFamilyBanner && (
+          <div className="mb-4 w-full max-w-5xl px-3">
+            <img
+              src={familyBannerWeb.url}
+              alt="Banner Family Gathering GGS Hair Studio Pangalengan 2026–2027"
+              width={2400}
+              height={1200}
+              className="aspect-[2/1] h-auto w-full rounded-lg shadow-lg"
+            />
+            <a
+              href={familyBannerFull.url}
+              download="banner-family-gathering-200x100cm.png"
+              className="mt-2 inline-block rounded-md bg-[#d6247a] px-4 py-2 text-sm font-semibold text-white"
+            >
+              Download untuk cetak (PNG 200×100 cm)
+            </a>
+          </div>
+        )}
         <div
           role="tablist"
           aria-label="Pilih bagian feed"
