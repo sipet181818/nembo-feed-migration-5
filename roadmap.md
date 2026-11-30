@@ -11,3 +11,4 @@
 - [x] GGS 69: slider foto lebih rapi profesional + nama jenis desain kuku
 - [x] GGS 69: teks grooming terlihat + isi diturunkan
 - [x] GGS 69: teks footer ditulis ulang tajam
+- [ ] Banner gathering GGS 2x1 m pakai dua logo (cewek & cowok)
