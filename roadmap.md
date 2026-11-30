@@ -14,3 +14,5 @@
 - [x] Banner gathering GGS 2x1 m pakai dua logo (cewek & cowok)
 - [ ] Pasang banner Family Gathering sebagai slide di tab Nempo Feed.
 - [ ] Perbagus teks banner mengikuti referensi gambar yang dikirim user.
+- [x] Pasang banner Family Gathering sebagai tab sendiri di deretan tab atas.
+- [x] Perbagus teks banner mengikuti referensi gambar yang dikirim user.

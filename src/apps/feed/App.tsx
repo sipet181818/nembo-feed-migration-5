@@ -414,8 +414,7 @@ type FeedSlide =
   | 63
   | 64
   | 65
-  | 66
-  | 67;
+  | 66;
 
 type ClientSlide = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69;
 
@@ -3285,6 +3284,7 @@ function App() {
     | 'bumper-bajidoran'
     | 'bumper-lineup'
     | 'bumper-djmc'
+    | 'family-banner'
   >('nempo');
   const [activeSlide, setActiveSlide] = useState<FeedSlide>(32);
   const [activeClientSlide, setActiveClientSlide] = useState<ClientSlide>(3);
@@ -3339,6 +3339,7 @@ function App() {
   const isGgsMen = activeFeed === 'ggs-men';
   const isGarutBeans = activeFeed === 'garut-beans';
   const isNempoStory = activeFeed === 'nempo-story';
+  const isFamilyBanner = activeFeed === 'family-banner';
   const isGgsGrandOpeningSlide =
     activeFeed === 'client' && activeClientSlide === 3;
   const isGgsRatusVideoSlide =
@@ -3629,7 +3630,7 @@ function App() {
       ? isGgsStory
         ? [1, 2, 3, 4, 5, 6, 7, 8, 9]
         : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69]
-      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, ...DIVISION_SLIDES, NEMPO_PAHLAWAN_SLIDE, NEMPO_CS_SLIDE, NEMPO_BAJIDORAN_SLIDE, NEMPO_BAJIDORAN_REEL_SLIDE, NEMPO_BAJIDORAN_SAWER_SLIDE, 49, NEMPO_SADULI_DJ_SLIDE, NEMPO_AJAK_REQUEST_SLIDE, NEMPO_HARI_INI_SLIDE, NEMPO_TERIMA_KASIH_SLIDE, NEMPO_MALAM_MINGGU_SLIDE, NEMPO_KOLABORASI_SLIDE, NEMPO_KOLABORASI_CARA_SLIDE, NEMPO_CAR_FREE_DAY_SLIDE, NEMPO_CFD_INFO_SLIDE, ...NEMPO_MOMEN_DIGITAL_SLIDES, NEMPO_BAJIDORAN_FEST_SLIDE, NEMPO_HARI_GURU_SLIDE, 67];
+      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, ...DIVISION_SLIDES, NEMPO_PAHLAWAN_SLIDE, NEMPO_CS_SLIDE, NEMPO_BAJIDORAN_SLIDE, NEMPO_BAJIDORAN_REEL_SLIDE, NEMPO_BAJIDORAN_SAWER_SLIDE, 49, NEMPO_SADULI_DJ_SLIDE, NEMPO_AJAK_REQUEST_SLIDE, NEMPO_HARI_INI_SLIDE, NEMPO_TERIMA_KASIH_SLIDE, NEMPO_MALAM_MINGGU_SLIDE, NEMPO_KOLABORASI_SLIDE, NEMPO_KOLABORASI_CARA_SLIDE, NEMPO_CAR_FREE_DAY_SLIDE, NEMPO_CFD_INFO_SLIDE, ...NEMPO_MOMEN_DIGITAL_SLIDES, NEMPO_BAJIDORAN_FEST_SLIDE, NEMPO_HARI_GURU_SLIDE];
   const selectedSlide =
     isGgsFeed ? activeClientSlide : activeSlide;
 
@@ -3747,6 +3748,19 @@ function App() {
           </button>
           <Button role="tab" aria-selected={isGgsMen} onClick={() => setActiveFeed('ggs-men')} className="ggs-men-tab" variant="ghost" size="sm">GGS Cowok</Button>
           <Button role="tab" aria-selected={isGarutBeans} onClick={() => setActiveFeed('garut-beans')} className="garut-beans-tab" variant="ghost" size="sm">Garut Beans</Button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={isFamilyBanner}
+            onClick={() => setActiveFeed('family-banner')}
+            className={`shrink-0 rounded-full px-4 py-2 text-[11px] font-black transition-colors ${
+              isFamilyBanner
+                ? 'bg-[#ffdd00] text-[#062f4d]'
+                : 'text-white/75 hover:text-white'
+            }`}
+          >
+            Family Gathering
+          </button>
           <button
             type="button"
             role="tab"
@@ -3869,6 +3883,20 @@ function App() {
             <PrebuiltVideoDownload key={activeFeed} src={nempoBumperMp4} fileName={isDjMcBumper ? 'Nempo-Bumper-07-DJ-MC.mp4' : isLineupBumper ? 'Nempo-Bumper-06-Saduli-Ragap.mp4' : isBajidoranBumper ? 'Nempo-Bumper-05-Bajidoran-DJ.mp4' : 'Nempo-Bar-Bumper.mp4'} />
           </div>
         )}
+        {isFamilyBanner && (
+          <div className="mb-3 flex flex-col items-center gap-2">
+            <PrebuiltPngDownload
+              key="family-gathering-banner"
+              src={familyBannerPrintPng.url}
+              fileName="banner-family-gathering-200x100cm.png"
+              label="Download PNG · 200×100 cm"
+              className="inline-flex items-center gap-2 rounded-full bg-[#b21652] px-4 py-2 text-[11px] font-black text-white shadow-[0_8px_20px_rgba(120,18,58,0.2)] transition-colors hover:bg-[#8d0f41] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffdd00] focus-visible:ring-offset-2"
+            />
+            <p className="max-w-[92vw] text-center text-[10px] font-medium text-slate-600">
+              PNG 7874×3937 — pas 200×100 cm pada 100 dpi, siap diserahkan ke percetakan.
+            </p>
+          </div>
+        )}
         {isGgsMen && ggsMenSlide === 11 && (
           <div className="mb-3 flex justify-center">
             <PrebuiltPngDownload
@@ -3979,7 +4007,7 @@ function App() {
           </div>
         )}
         {isGgsMen && ggsMenSlide === 1 && <div className="mb-3"><Button asChild><a href={ggsMenVideo.url} download="GGS-Cowok-Pilihan-Rambut.mp4"><Download className="h-4 w-4" aria-hidden="true" />Download video · MP4 1440×1920</a></Button></div>}
-        {!isGgsMen && !isCoupon && !isQCard && !isSpreadsheet && !isRundown && !isBumper && !isNempoStory && !isNempoBumper && (
+        {!isGgsMen && !isCoupon && !isQCard && !isSpreadsheet && !isRundown && !isBumper && !isNempoStory && !isNempoBumper && !isFamilyBanner && (
           <div className="mb-3 flex flex-col items-center gap-2">
             {activeFeed === 'client' && activeClientSlide === 12 ? (
               <Button asChild>
@@ -4638,19 +4666,6 @@ function App() {
                   PNG 3240×4320, teks tajam. Di iPad/iPhone pilih “Simpan Gambar” atau “Simpan ke File”.
                 </p>
               </>
-            ) : isNempoFeed && activeSlide === 67 ? (
-              <>
-                <PrebuiltPngDownload
-                  key="nempo-feed-67"
-                  src={familyBannerPrintPng.url}
-                  fileName="banner-family-gathering-200x100cm.png"
-                  label="Download PNG · 200×100 cm"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#b21652] px-4 py-2 text-[11px] font-black text-white shadow-[0_8px_20px_rgba(120,18,58,0.2)] transition-colors hover:bg-[#8d0f41] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffdd00] focus-visible:ring-offset-2"
-                />
-                <p className="max-w-[92vw] text-center text-[10px] font-medium text-slate-600">
-                  PNG 7874×3937 — pas 200×100 cm pada 100 dpi, siap diserahkan ke percetakan.
-                </p>
-              </>
             ) : isNempoFeed && activeSlide === NEMPO_AJAK_REQUEST_SLIDE ? (
               <>
                 <PrebuiltVideoDownload key="nempo-feed-51" src={ajak51VideoAsset.url} fileName="Nempo-ID-51-Mau-Ajak-Siapa-Request-Lagu.mp4" />
@@ -4830,6 +4845,8 @@ function App() {
           >
             <SpreadsheetViewer />
           </Suspense>
+        ) : isFamilyBanner ? (
+          <NempoFamilyBannerSlide exportRef={exportRef} />
         ) : isCoupon ? (
           <GgsCouponDesigner />
         ) : isRundown ? (
@@ -4910,8 +4927,6 @@ function App() {
             exportRef={exportRef}
             slideNumber={activeSlide}
           />
-        ) : isNempoFeed && activeSlide === 67 ? (
-          <NempoFamilyBannerSlide exportRef={exportRef} />
         ) : (
           <FeedArtwork slide={activeSlide} exportRef={exportRef} />
         )}
@@ -4963,7 +4978,7 @@ function App() {
             ))}
           </div>
         )}
-        {!isGgsMen && !isGarutBeans && !isNempoStory && !isSpreadsheet && !isRundown && !isBumper && !isNempoBumper && !isCoupon && !isQCard && !isPhotobooth && !isMemberCard && !isCalendar && <div
+        {!isGgsMen && !isGarutBeans && !isNempoStory && !isSpreadsheet && !isRundown && !isBumper && !isNempoBumper && !isCoupon && !isQCard && !isPhotobooth && !isMemberCard && !isCalendar && !isFamilyBanner && <div
           className="mt-4 flex max-w-[94vw] items-center gap-1 overflow-x-auto rounded-full bg-[#062f4d] p-1 shadow-[0_8px_20px_rgba(0,40,78,0.2)] max-[640px]:mb-4 max-[640px]:gap-0.5 max-[640px]:p-0.5"
           aria-label={
             isGgsStory
