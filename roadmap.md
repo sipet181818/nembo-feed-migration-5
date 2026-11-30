@@ -12,7 +12,7 @@
 - [x] GGS 69: teks grooming terlihat + isi diturunkan
 - [x] GGS 69: teks footer ditulis ulang tajam
 - [x] Banner gathering GGS 2x1 m pakai dua logo (cewek & cowok)
-- [ ] Pasang banner Family Gathering sebagai slide di tab Nempo Feed.
-- [ ] Perbagus teks banner mengikuti referensi gambar yang dikirim user.
 - [x] Pasang banner Family Gathering sebagai tab sendiri di deretan tab atas.
 - [x] Perbagus teks banner mengikuti referensi gambar yang dikirim user.
+- [x] Ganti background banner Family Gathering dengan gambar kiriman terbaru.
+- [x] Paskan posisi teks banner agar tidak menutupi gambar kegiatan.
