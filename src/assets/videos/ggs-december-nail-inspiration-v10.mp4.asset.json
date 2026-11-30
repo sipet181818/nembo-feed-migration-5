@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "9f8ca587-3fb1-43b2-bf79-9416e124c9e7",
-  "project_id": "9089d625-73f9-4da8-9760-ad1a5dc6328e",
-  "url": "/__l5e/assets-v1/9f8ca587-3fb1-43b2-bf79-9416e124c9e7/ggs-december-nail-inspiration-v10.mp4",
-  "r2_key": "a/v1/9089d625-73f9-4da8-9760-ad1a5dc6328e/9f8ca587-3fb1-43b2-bf79-9416e124c9e7/ggs-december-nail-inspiration-v10.mp4",
-  "original_filename": "ggs-december-nail-inspiration-v10.mp4",
-  "size": 14953115,
   "content_type": "video/mp4",
-  "created_at": "2026-11-28T08:31:29Z"
+  "created_at": "2026-11-28T08:31:29Z",
+  "original_filename": "ggs-december-nail-inspiration-v10.mp4",
+  "project_id": "2f195dc7-97dc-4873-b854-bacc61d83681",
+  "r2_key": "a/v1/2f195dc7-97dc-4873-b854-bacc61d83681/9f8ca587-3fb1-43b2-bf79-9416e124c9e7/ggs-december-nail-inspiration-v10.mp4",
+  "size": 14953115,
+  "url": "/__l5e/assets-v1/9f8ca587-3fb1-43b2-bf79-9416e124c9e7/ggs-december-nail-inspiration-v10.mp4",
+  "version": 1
 }
