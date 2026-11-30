@@ -1,5 +1,3 @@
-import familyBannerWeb from '@/assets/family-gathering-banner-web.jpg.asset.json';
-import familyBannerFull from '@/assets/family-gathering-banner.png.asset.json';
 import gscLogoImage from '@/assets/good-story-cafe-logo.jpg';
 import { GgsPromoPijatSlide } from './components/GgsPromoPijatSlide';
 import ggsPromoPijatPng from '@/assets/ggs-feed-65-promo-pijat.png';
@@ -308,6 +306,8 @@ import { NEMPO_BAJIDORAN_FEST_SLIDE, NEMPO_BAJIDORAN_STORY_SLIDE, nempoBajidoran
 import { NempoBajidoranFestSlide } from './components/NempoBajidoranFestSlide';
 import { NEMPO_HARI_GURU_SLIDE } from './components/nempo-hari-guru';
 import { NempoHariGuruSlide } from './components/NempoHariGuruSlide';
+import { NempoFamilyBannerSlide } from './components/NempoFamilyBannerSlide';
+import familyBannerPrintPng from '@/assets/family-gathering-banner.png.asset.json';
 import carFreeDay57Png from '@/assets/nempo-feed-57/nempo-feed-57-car-free-day.png.asset.json';
 import cfdInfo58Png from '@/assets/nempo-feed-58/nempo-feed-58-cfd-info.png.asset.json';
 import momenDigital59Png from '@/assets/nempo-feed-59-62/nempo-feed-59-momen-digital.png.asset.json';
@@ -414,7 +414,8 @@ type FeedSlide =
   | 63
   | 64
   | 65
-  | 66;
+  | 66
+  | 67;
 
 type ClientSlide = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69;
 
@@ -3263,7 +3264,6 @@ function ClientFeedArtwork({
 }
 
 function App() {
-  const [showFamilyBanner, setShowFamilyBanner] = useState(false);
   const [activeFeed, setActiveFeed] = useState<
     | 'nempo'
     | 'client'
@@ -3629,7 +3629,7 @@ function App() {
       ? isGgsStory
         ? [1, 2, 3, 4, 5, 6, 7, 8, 9]
         : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69]
-      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, ...DIVISION_SLIDES, NEMPO_PAHLAWAN_SLIDE, NEMPO_CS_SLIDE, NEMPO_BAJIDORAN_SLIDE, NEMPO_BAJIDORAN_REEL_SLIDE, NEMPO_BAJIDORAN_SAWER_SLIDE, 49, NEMPO_SADULI_DJ_SLIDE, NEMPO_AJAK_REQUEST_SLIDE, NEMPO_HARI_INI_SLIDE, NEMPO_TERIMA_KASIH_SLIDE, NEMPO_MALAM_MINGGU_SLIDE, NEMPO_KOLABORASI_SLIDE, NEMPO_KOLABORASI_CARA_SLIDE, NEMPO_CAR_FREE_DAY_SLIDE, NEMPO_CFD_INFO_SLIDE, ...NEMPO_MOMEN_DIGITAL_SLIDES, NEMPO_BAJIDORAN_FEST_SLIDE, NEMPO_HARI_GURU_SLIDE];
+      : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, ...DIVISION_SLIDES, NEMPO_PAHLAWAN_SLIDE, NEMPO_CS_SLIDE, NEMPO_BAJIDORAN_SLIDE, NEMPO_BAJIDORAN_REEL_SLIDE, NEMPO_BAJIDORAN_SAWER_SLIDE, 49, NEMPO_SADULI_DJ_SLIDE, NEMPO_AJAK_REQUEST_SLIDE, NEMPO_HARI_INI_SLIDE, NEMPO_TERIMA_KASIH_SLIDE, NEMPO_MALAM_MINGGU_SLIDE, NEMPO_KOLABORASI_SLIDE, NEMPO_KOLABORASI_CARA_SLIDE, NEMPO_CAR_FREE_DAY_SLIDE, NEMPO_CFD_INFO_SLIDE, ...NEMPO_MOMEN_DIGITAL_SLIDES, NEMPO_BAJIDORAN_FEST_SLIDE, NEMPO_HARI_GURU_SLIDE, 67];
   const selectedSlide =
     isGgsFeed ? activeClientSlide : activeSlide;
 
@@ -3668,31 +3668,6 @@ function App() {
           isSpreadsheet ? 'justify-start' : 'justify-center'
         }`}
       >
-        <button
-          type="button"
-          onClick={() => setShowFamilyBanner((v) => !v)}
-          className="mb-2 rounded-full bg-[#d6247a] px-4 py-1.5 text-sm font-bold text-white shadow"
-        >
-          {showFamilyBanner ? 'Tutup Banner Family Gathering' : 'Lihat Banner Family Gathering'}
-        </button>
-        {showFamilyBanner && (
-          <div className="mb-4 w-full max-w-5xl px-3">
-            <img
-              src={familyBannerWeb.url}
-              alt="Banner Family Gathering GGS Hair Studio Pangalengan 2026–2027"
-              width={2400}
-              height={1200}
-              className="aspect-[2/1] h-auto w-full rounded-lg shadow-lg"
-            />
-            <a
-              href={familyBannerFull.url}
-              download="banner-family-gathering-200x100cm.png"
-              className="mt-2 inline-block rounded-md bg-[#d6247a] px-4 py-2 text-sm font-semibold text-white"
-            >
-              Download untuk cetak (PNG 200×100 cm)
-            </a>
-          </div>
-        )}
         <div
           role="tablist"
           aria-label="Pilih bagian feed"
@@ -4663,6 +4638,19 @@ function App() {
                   PNG 3240×4320, teks tajam. Di iPad/iPhone pilih “Simpan Gambar” atau “Simpan ke File”.
                 </p>
               </>
+            ) : isNempoFeed && activeSlide === 67 ? (
+              <>
+                <PrebuiltPngDownload
+                  key="nempo-feed-67"
+                  src={familyBannerPrintPng.url}
+                  fileName="banner-family-gathering-200x100cm.png"
+                  label="Download PNG · 200×100 cm"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#b21652] px-4 py-2 text-[11px] font-black text-white shadow-[0_8px_20px_rgba(120,18,58,0.2)] transition-colors hover:bg-[#8d0f41] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ffdd00] focus-visible:ring-offset-2"
+                />
+                <p className="max-w-[92vw] text-center text-[10px] font-medium text-slate-600">
+                  PNG 7874×3937 — pas 200×100 cm pada 100 dpi, siap diserahkan ke percetakan.
+                </p>
+              </>
             ) : isNempoFeed && activeSlide === NEMPO_AJAK_REQUEST_SLIDE ? (
               <>
                 <PrebuiltVideoDownload key="nempo-feed-51" src={ajak51VideoAsset.url} fileName="Nempo-ID-51-Mau-Ajak-Siapa-Request-Lagu.mp4" />
@@ -4922,6 +4910,8 @@ function App() {
             exportRef={exportRef}
             slideNumber={activeSlide}
           />
+        ) : isNempoFeed && activeSlide === 67 ? (
+          <NempoFamilyBannerSlide exportRef={exportRef} />
         ) : (
           <FeedArtwork slide={activeSlide} exportRef={exportRef} />
         )}
