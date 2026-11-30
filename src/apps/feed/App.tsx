@@ -3665,6 +3665,12 @@ function App() {
           isSpreadsheet ? 'justify-start' : 'justify-center'
         }`}
       >
+        <a
+          href="/family-gathering"
+          className="mb-2 rounded-full bg-[#d6247a] px-4 py-1.5 text-sm font-bold text-white shadow"
+        >
+          Lihat Banner Family Gathering
+        </a>
         <div
           role="tablist"
           aria-label="Pilih bagian feed"
