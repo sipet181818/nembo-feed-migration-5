@@ -20,3 +20,4 @@
 - [x] Pakai empat foto kiriman untuk peserta paintball dan jeep; pertahankan rafting, teks, dan logo, lalu perbarui preview dan cetak.
 - [x] Ganti wajah hasil AI dengan potongan wajah dari foto asli agar mirip dan tidak aneh; satukan warna/tepian, perbarui preview dan unduhan.
 - [x] Gambar ulang wajah asli agar menyatu dengan ilustrasi (tidak ditempel).
+- [x] Peserta Family Gathering jadi foto realistis dengan wajah asli (bukan kartun).
