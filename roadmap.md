@@ -19,3 +19,4 @@
 - [x] Buat delapan peserta rafting bergaya ilustrasi dari foto kiriman; perbarui preview dan unduhan (kemiripan wajah perlu penilaian pemilik, bukan identik foto).
 - [x] Pakai empat foto kiriman untuk peserta paintball dan jeep; pertahankan rafting, teks, dan logo, lalu perbarui preview dan cetak.
 - [x] Ganti wajah hasil AI dengan potongan wajah dari foto asli agar mirip dan tidak aneh; satukan warna/tepian, perbarui preview dan unduhan.
+- [x] Gambar ulang wajah asli agar menyatu dengan ilustrasi (tidak ditempel).
